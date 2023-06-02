@@ -50,8 +50,7 @@ In order to authenticate for sending emails, you need to generate an app passwor
 ## Sending emails
 Finally, we have everything we need to start sending emails.
 <br>The mail sender needs 2 things to send emails:
-- The `mail_list.csv` file. This is used to configure to whom we want to send emails, and what files to attach to each individual.
-<br>It is basically a sprite sheet downloaded in a `.csv` (comma-separated values) format. For the sake of the tutorial, we are going to use the following sheet. Keep in mind that it doesn't have to be exactly like this one. We can configure the mail sender to use any sheet.
+- The `mail_list.csv` file. This is used to configure to whom we want to send emails, and what files to attach to each individual. It is basically a sprite sheet downloaded in a `.csv` (comma-separated values) format. For the sake of the tutorial, we are going to use the following sheet. Keep in mind that it doesn't have to look exactly like this one. We can configure the mail sender to use any sheet.
 
 ![sheet](https://github.com/dbrizov/able-mentor-automation/assets/3619573/0e04649e-55d3-45cc-90f8-c386f4299ac5)
 
