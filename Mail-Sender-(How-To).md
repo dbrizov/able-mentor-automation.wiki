@@ -28,7 +28,7 @@ Before we configure and use the mail sender, you need to configure the Gmail acc
 
 ![2_step_verification](https://github.com/dbrizov/able-mentor-automation/assets/3619573/f62e9230-4791-4194-9718-8956b8afa571)
 
-### Generate App Password
+### Generate app password
 In order to authenticate for sending emails, you need to generate an app password that we will lose later in the mail sender setup.
 - Go to [myaccount.google.com/apppasswords](myaccount.google.com/apppasswords). It will ask you to log in. You must log in with the email you want to send emails with
 - When you log in you will see the following screen
@@ -43,6 +43,6 @@ In order to authenticate for sending emails, you need to generate an app passwor
 
 ![app_password_type_in_python](https://github.com/dbrizov/able-mentor-automation/assets/3619573/5d2c5780-97a6-44ba-87a2-782638721db8)
 
-- A new window will show up with a 16-letter password. Copy that password, and save it somewhere. If you lose it, you will have to generate a new one
+- A new window will show up with a 16-character password. Copy that password, and save it somewhere. If you lose it, you will have to generate a new one
 
 ![app_password_generated](https://github.com/dbrizov/able-mentor-automation/assets/3619573/bcc2b501-610e-4d24-b83a-44df0f9ffc1a)
