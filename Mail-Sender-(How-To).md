@@ -46,3 +46,19 @@ In order to authenticate for sending emails, you need to generate an app passwor
 - A new window will show up with a 16-character password. Copy that password, and save it somewhere. If you lose it, you will have to generate a new one
 
 ![app_password_generated](https://github.com/dbrizov/able-mentor-automation/assets/3619573/bcc2b501-610e-4d24-b83a-44df0f9ffc1a)
+
+## Sending emails
+Finally, we have everything we need to start sending emails.
+<br>The mail sender needs 2 things to send emails:
+- The `mail_list.csv` file. This is used to configure to whom we want to send emails, and what files to attach to each individual.
+<br>It is basically a sprite sheet downloaded in a `.csv` (comma-separated values) format. For the sake of the tutorial, we are going to use the following sheet. Keep in mind that it doesn't have to be exactly like this one. We can configure the mail sender to use any sheet.
+
+![sheet](https://github.com/dbrizov/able-mentor-automation/assets/3619573/0e04649e-55d3-45cc-90f8-c386f4299ac5)
+
+- The `mail_sender.xml` file. Here we configure our login credentials, the message and where to look for attachments, and how to read the `mail_list.csv` file
+
+### Configuration of mail_sender.xml
+- Open the `mail_sender.xml` with any text editor. It should look like this:
+
+![mail_sender.xml](https://github.com/dbrizov/able-mentor-automation/assets/3619573/c9288f5a-6bec-4d74-b246-47ea27f53c68)
+
