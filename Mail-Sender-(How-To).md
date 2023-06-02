@@ -72,7 +72,7 @@ It is pretty much self-explanatory with the exception of the things inside the `
     </login>
 ```
 
-- Here you type in the subject and the body of the message. You all specify the folder in which to look for email attachments. In this case, the folder is called **mail_attachments**, and any attachment files should be placed in there. Which file to attach to each receiver is specified in the sheet that you downloaded as a `mail_list.csv` file.
+- Here you type in the subject and the body of the message. You also specify the folder in which to look for email attachments. In this case, the folder is called **mail_attachments**, and any attachment files should be placed in there. Which file to attach to each receiver is specified in the sheet that you downloaded as a `mail_list.csv` file.
 
 ```
     <message>
