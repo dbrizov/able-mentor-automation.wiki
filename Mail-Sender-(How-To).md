@@ -111,7 +111,7 @@ All that is left is to run the script. Open a terminal at the location where the
 
 ![mail_sender](https://github.com/dbrizov/able-mentor-automation/assets/3619573/36867f61-233d-454f-91c5-c918308177d4)
 
-After the script finishes executing you will find a newly generated `mail_sender.log` file where you can see what happened. If any error occurs, it will also be added to the log. In such a case - contact me. If no there were no issues, it should look like this:
+After the script finishes executing you will find a newly generated `mail_sender.log` file where you can see what happened. If any error occurs, it will also be added to the log. In such a case - contact me. If there were no issues, it should look like this:
 
 ```
 INFO:root:Sending email to 'xxx00@gmail.com' | Attached file: 'ID-00.pdf'
