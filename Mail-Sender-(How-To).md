@@ -1,2 +1,48 @@
-## Installing Python
+Here I will explain what you need, and how to use the mail_sender.py script to send emails
+
+## Install Python
 You need to go to Python's [official site](https://www.python.org/downloads/) and download it.
+Download the latest version for your operating system.
+The installation is not difficult, just follow the instructions.
+
+## Download the Mail Sender
+Go [here](https://github.com/dbrizov/able-mentor-automation/releases),
+navigate to the latest version of the mail sender, and download the `mail_sender.zip`.
+<br>When you extract it you will see the following files:
+
+![zip_files](https://github.com/dbrizov/able-mentor-automation/assets/3619573/61a3560d-1c47-41c1-ac44-92e7b744af18)
+
+## Configure your Gmail account
+Before we configure and use the mail sender, you need to configure the Gmail account you want to send emails with.
+### Enable 2-Step Verification
+- Go to [https://myaccount.google.com](https://myaccount.google.com)
+- You might have more than 1 email, so choose the one you want to configure from the top-right corner
+
+![multiple_emails](https://github.com/dbrizov/able-mentor-automation/assets/3619573/e182e925-e707-43e3-9935-f27e85e2f5e9)
+
+- Go to the **Security** settings on the top-left corner
+
+![security_section](https://github.com/dbrizov/able-mentor-automation/assets/3619573/87026c3b-5d5b-44aa-96dc-885a1ceaefc3)
+
+- Find the **2-Step Verification** section, and follow the instructions to set it up
+
+![2_step_verification](https://github.com/dbrizov/able-mentor-automation/assets/3619573/f62e9230-4791-4194-9718-8956b8afa571)
+
+### Generate App Password
+In order to authenticate for sending emails, you need to generate an app password that we will lose later in the mail sender setup.
+- Go to [myaccount.google.com/apppasswords](myaccount.google.com/apppasswords). It will ask you to log in. You must log in with the email you want to send emails with
+- When you log in you will see the following screen
+
+![app_password_initial_screen](https://github.com/dbrizov/able-mentor-automation/assets/3619573/80a6abd5-fcfe-47cb-8327-96ab82317309)
+
+- Click on the **Select app** dropdown and choose **Other (Custom name)**
+
+![app_password_dropdown](https://github.com/dbrizov/able-mentor-automation/assets/3619573/d749c711-af8b-4a27-be29-896ce88b61fb)
+
+- Type in **Python** and press the **Generate** button
+
+![app_password_type_in_python](https://github.com/dbrizov/able-mentor-automation/assets/3619573/5d2c5780-97a6-44ba-87a2-782638721db8)
+
+- A new window will show up with a 16-letter password. Copy that password, and save it somewhere. If you lose it, you will have to generate a new one
+
+![app_password_generated](https://github.com/dbrizov/able-mentor-automation/assets/3619573/bcc2b501-610e-4d24-b83a-44df0f9ffc1a)
