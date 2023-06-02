@@ -62,3 +62,29 @@ Finally, we have everything we need to start sending emails.
 
 ![mail_sender.xml](https://github.com/dbrizov/able-mentor-automation/assets/3619573/c9288f5a-6bec-4d74-b246-47ea27f53c68)
 
+It is pretty much self-explanatory with the exception of the things inside the `<csv></csv>` tag where you might get confused, but I will go through all the settings.
+
+- Here you need to type in your email address and the app password that we generated
+
+```
+    <login>
+        <sender_email>youremail@gmail.com</sender_email>
+        <password>yourapppassword</password>
+    </login>
+```
+
+- Here you type in the subject and the body of the message. You all specify the folder in which to look for email attachments. In this case, the folder is called **mail_attachments**, and any attachment files should be placed in there. Which file to attach to each receiver is specified in the sheet that you downloaded as a `mail_list.csv` file.
+
+```
+    <message>
+        <subject>Email Subject</subject>
+        <body>
+Lorem ipsum dolor sit amet, consectetur adipiscing elit,
+sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+Dolor sit amet consectetur adipiscing elit pellentesque habitant morbi tristique.
+Nisl purus in mollis nunc sed id semper.
+Cursus in hac habitasse platea dictumst quisque sagittis purus sit.
+Tincidunt eget nullam non nisi est sit amet facilisis.
+        </body>
+        <attachments_folder_name>mail_attachments</attachments_folder_name>
+    </message>
