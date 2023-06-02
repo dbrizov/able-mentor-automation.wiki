@@ -30,7 +30,7 @@ Before we configure and use the mail sender, you need to configure the Gmail acc
 
 ### Generate app password
 In order to authenticate for sending emails, you need to generate an app password that we will lose later in the mail sender setup.
-- Go to [myaccount.google.com/apppasswords](myaccount.google.com/apppasswords). It will ask you to log in. You must log in with the email you want to send emails with
+- Go to [https://myaccount.google.com/apppasswords](https://myaccount.google.com/apppasswords). It will ask you to log in. You must log in with the email you want to send emails with
 - When you log in you will see the following screen
 
 ![app_password_initial_screen](https://github.com/dbrizov/able-mentor-automation/assets/3619573/80a6abd5-fcfe-47cb-8327-96ab82317309)
