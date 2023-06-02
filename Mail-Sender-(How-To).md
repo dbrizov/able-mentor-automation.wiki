@@ -66,15 +66,18 @@ It is pretty much self-explanatory with the exception of the things inside the `
 - Here you need to type in your email address and the app password that we generated
 
 ```
+...
     <login>
         <sender_email>youremail@gmail.com</sender_email>
         <password>yourapppassword</password>
     </login>
+...
 ```
 
 - Here you type in the subject and the body of the message. You also specify the folder in which to look for email attachments. In this case, the folder is called **mail_attachments**, and any attachment files should be placed in there. Which file to attach to each receiver is specified in the sheet that you downloaded as a `mail_list.csv` file.
 
 ```
+...
     <message>
         <subject>Email Subject</subject>
         <body>
@@ -87,17 +90,20 @@ Tincidunt eget nullam non nisi est sit amet facilisis.
         </body>
         <attachments_folder_name>mail_attachments</attachments_folder_name>
     </message>
+...
 ```
 
 - Here you specify the name of the `.csv` file that the mail sender is going use, and you specify which are the columns for the receivers' names, emails and file attachments.
 
 ```
+...
     <csv>
         <file_name>mail_list.csv</file_name>
         <receiver_name_index>1</receiver_name_index>
         <receiver_email_index>2</receiver_email_index>
         <attachment_file_index>3</attachment_file_index>
     </csv>
+...
 ```
 
 You can see that `receiver_name_index = 1`, `receiver_email_index = 2`, and `attachment_file_index = 3`. This means that the **1st** column is the column with the receivers' names, the **2nd** column is the column with the receivers' emails, and the **3rd** column is the column with the receivers' attachment files. We always start to count from **zero**, so the **ID** column is the **0th** column.
