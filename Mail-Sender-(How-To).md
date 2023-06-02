@@ -56,7 +56,7 @@ Finally, we have everything we need to start sending emails.
 
 - The `mail_sender.xml` file. Here we configure our login credentials, the message and where to look for attachments, and how to read the `mail_list.csv` file
 
-### Configuration of mail_sender.xml
+### Configuring the mail_sender.xml
 - Open the `mail_sender.xml` with any text editor. It should look like this:
 
 ![mail_sender.xml](https://github.com/dbrizov/able-mentor-automation/assets/3619573/c9288f5a-6bec-4d74-b246-47ea27f53c68)
