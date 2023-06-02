@@ -88,3 +88,24 @@ Tincidunt eget nullam non nisi est sit amet facilisis.
         </body>
         <attachments_folder_name>mail_attachments</attachments_folder_name>
     </message>
+```
+
+- Here you specify the name of the `.csv` file that the mail sender is going use, and you specify which are the columns for the receivers' names, emails and file attachments.
+
+```
+    <csv>
+        <file_name>mail_list.csv</file_name>
+        <receiver_name_index>1</receiver_name_index>
+        <receiver_email_index>2</receiver_email_index>
+        <attachment_file_index>3</attachment_file_index>
+    </csv>
+```
+
+You can see that `receiver_name_index = 1`, `receiver_email_index = 2`, and `attachment_file_index = 3`. This means that the **1st** column is the column with the receivers' names, the **2nd** column is the column with the receivers' emails, and the **3th** column is the column with the receivers' attachment files. We always start to count from **zero**, so the **ID** column **0** column.
+
+![sheet_indexed](https://github.com/dbrizov/able-mentor-automation/assets/3619573/9f129f0e-c679-4b83-90ae-4155f509e750)
+
+**NOTE: Keep in mind that if you don't want to attach files, you need to specify a negative index for the attachment file column - `<attachment_file_index>-1</attachment_file_index>`**
+
+### Running the script
+All that is left is to run the script. Open a terminal at the location where the `mail_sender.py` script is located, and run the following command - `python mail_sender.py`.
