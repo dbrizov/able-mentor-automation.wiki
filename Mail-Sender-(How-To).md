@@ -108,4 +108,21 @@ You can see that `receiver_name_index = 1`, `receiver_email_index = 2`, and `att
 **NOTE: Keep in mind that if you don't want to attach files, you need to specify a negative index for the attachment file column - `<attachment_file_index>-1</attachment_file_index>`**
 
 ### Running the script
-All that is left is to run the script. Open a terminal at the location where the `mail_sender.py` script is located, and run the following command - `python mail_sender.py`.
+All that is left is to run the script. Open a terminal at the location where the `mail_sender.py` script is located, and run the following command - `python mail_sender.py`. Keep in mind that in the example below I am adding a `--debug` argument to the command, but you must not.
+
+![mail_sender](https://github.com/dbrizov/able-mentor-automation/assets/3619573/36867f61-233d-454f-91c5-c918308177d4)
+
+After the script finishes executing you will find a newly generated `mail_sender.log` file where you can see what happened. If any error occurs, it will also be added to the log. In such a case - contact me. If no there were no issues, it should look like this:
+
+```
+INFO:root:Sending email to 'xxx00@gmail.com' | Attached file: 'ID-00.pdf'
+INFO:root:Sending email to 'xxx01@gmail.com' | Attached file: 'ID-01.pdf'
+INFO:root:Sending email to 'xxx02@gmail.com' | Attached file: 'ID-02.pdf'
+INFO:root:Sending email to 'xxx03@gmail.com' | Attached file: 'ID-03.pdf'
+INFO:root:Sending email to 'xxx04@gmail.com' | Attached file: 'ID-04.pdf'
+INFO:root:Sending email to 'xxx05@gmail.com' | Attached file: 'ID-05.pdf'
+INFO:root:Sending email to 'xxx06@gmail.com' | Attached file: 'ID-06.pdf'
+INFO:root:Sending email to 'xxx07@gmail.com' | Attached file: 'ID-07.pdf'
+INFO:root:Sending email to 'xxx08@gmail.com' | Attached file: 'ID-08.pdf'
+INFO:root:Sending email to 'xxx09@gmail.com' | Attached file: 'ID-09.pdf'
+```
