@@ -100,7 +100,7 @@ Tincidunt eget nullam non nisi est sit amet facilisis.
     </csv>
 ```
 
-You can see that `receiver_name_index = 1`, `receiver_email_index = 2`, and `attachment_file_index = 3`. This means that the **1st** column is the column with the receivers' names, the **2nd** column is the column with the receivers' emails, and the **3th** column is the column with the receivers' attachment files. We always start to count from **zero**, so the **ID** column **0** column.
+You can see that `receiver_name_index = 1`, `receiver_email_index = 2`, and `attachment_file_index = 3`. This means that the **1st** column is the column with the receivers' names, the **2nd** column is the column with the receivers' emails, and the **3rd** column is the column with the receivers' attachment files. We always start to count from **zero**, so the **ID** column is the **0th** column.
 
 ![sheet_indexed](https://github.com/dbrizov/able-mentor-automation/assets/3619573/9f129f0e-c679-4b83-90ae-4155f509e750)
 
